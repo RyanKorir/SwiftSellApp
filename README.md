@@ -47,7 +47,7 @@ npm run start
 ## Features
 
 - **Local-First**: All data is stored in a local `sqlite.db` file.
-- **Security**: Access is protected by a 4-digit PIN (Default: `****`).
+- **Security**: Access is protected by a 4-digit PIN (Default: `0000`).
 - **Gamification**: Earn XP and level up as you complete business tasks.
 - **Finances**: Track revenue, profit, and expenses in real-time.
 - **Backups**: Export your entire database to a JSON file for safety.
